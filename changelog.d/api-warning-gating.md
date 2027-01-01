@@ -1,0 +1,1 @@
+- **API:** Ignore warning-level failures in `Result.exit_code` and `assert_passes` when no check IDs are selected.
